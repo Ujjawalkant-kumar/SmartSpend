@@ -1,10 +1,10 @@
-# Smart Expense Manager 💰
+# SmartSpend 💰
 
 A simple and responsive web application for tracking income, expenses, and monthly budgets.
 
 ## 📌 About the Project
 
-Smart Expense Manager helps users keep track of their personal finances in one place. Users can add income and expenses, categorize transactions, monitor their balance, and see how much of their monthly budget has been used.
+SmartSpend helps users keep track of their personal finances in one place. Users can add income and expenses, categorize transactions, monitor their balance, and see how much of their monthly budget has been used.
 
 The current version is a frontend-based application that stores transaction data locally in the browser.
 
@@ -32,7 +32,7 @@ The current version is a frontend-based application that stores transaction data
 ## 📂 Project Structure
 
 ```text
-Smart-Expense-Manager/
+SmartSpend
 │
 ├── index.html
 ├── style.css
